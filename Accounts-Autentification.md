@@ -18,6 +18,7 @@ POST `http://sma-a4.herokuapp.com/auth/signup`
 
 Form Parameters: name, email, password
 
+***
 
 ## Authentication for 3rd party platforms account:
 

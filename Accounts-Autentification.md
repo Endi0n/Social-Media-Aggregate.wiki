@@ -20,7 +20,7 @@ Form Parameters: name, email, password
 
 ***
 
-## Authentication for 3rd party platforms account:
+## Authentication for 3rd party platforms accounts:
 
 GET `http://sma-a4.herokuapp.com/linkedin/auth`
 

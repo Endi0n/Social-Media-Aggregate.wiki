@@ -27,5 +27,3 @@ GET `http://sma-a4.herokuapp.com/linkedin/auth`
 GET `http://sma-a4.herokuapp.com/twitter/auth`
 
 GET `http://sma-a4.herokuapp.com/tumblr/auth`
-
-Parameters: redirect_uri

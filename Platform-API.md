@@ -112,3 +112,23 @@ Deletes a certain post.
     "message": "Post deleted."
 }
 ```
+# 7. Token
+
+Returns a JWT token, signed with the key: v[ex+Tw74scKC8VS.
+
+**Example**: http://sma-a4.herokuapp.com/token
+
+# 8. Making a post
+
+Creates a post, with an image, gif, video, or text. On Twitter, you can post only one gif(<15MB), one video, OR an image(<5MB) and a text.
+
+`POST https://sma-a4.herokuapp.com/<platform>/post`
+
+**Example**: https://sma-a4.herokuapp.com/twitter/post
+
+**Return**: JSON like:
+```
+{
+    "message": "Posted successfully."
+}
+```

@@ -79,12 +79,23 @@ Returns statistics (likes/comments/shares average and sum) for a platform.
 
 Returns posts in a descending order according to the number of likes.
 
-`GET http://sma-a4.herokuapp.com/<platform>/profile/ranked`
+`GET http://sma-a4.herokuapp.com/<platform>/profile/posts/ranked`
 
-**Example**: http://sma-a4.herokuapp.com/twitter/profile/ranked
+**Example**: http://sma-a4.herokuapp.com/twitter/profile/posts/ranked
 
 **Return**: JSON like:
 ```
-* trebuie introdus exemplu *
+{
+    "posts": [
+        {
+            "comments_count": 0,
+            "created_at": 1588585518.0,
+            "id": "1257244906105507840",
+            "likes": 0,
+            "shares": 0,
+            "text": "Video1"
+        }
+    ]
+}
 ```
 

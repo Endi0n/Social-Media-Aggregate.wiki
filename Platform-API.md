@@ -1,4 +1,17 @@
-# 1. Retrieve Posts
+# 1. Retrieve Profile
+
+Returns profile informations (picture/name/followers) for a platform.
+
+`GET http://sma-a4.herokuapp.com/<platform>/profile`
+
+**Example**: http://sma-a4.herokuapp.com/twitter/profile
+
+**Return**: JSON like:
+```
+* trebuie introdus exemplu *
+```
+
+# 2. Retrieve Posts
 
 Returns posts from the Linkedin, Twitter, or Tumblr account.
 
@@ -15,7 +28,7 @@ Returns posts from the Linkedin, Twitter, or Tumblr account.
 }
 ```
 
-# 2. Retrieve Post Info
+# 3. Retrieve Post Info
 
 Returns information for a specific post.
 
@@ -35,7 +48,7 @@ Returns information for a specific post.
 }
 ```
 
-# 3. Platform Statistics
+# 4. Platform Statistics
 
 Returns statistics (likes/comments/shares average and sum) for a platform.
 
@@ -58,3 +71,16 @@ Returns statistics (likes/comments/shares average and sum) for a platform.
     "shares_sum": 5
 }
 ```
+# 5. Post Ranking
+
+Returns posts in a descending order according to the number of likes.
+
+`GET http://sma-a4.herokuapp.com/<platform>/profile/ranked`
+
+**Example**: http://sma-a4.herokuapp.com/twitter/profile/ranked
+
+**Return**: JSON like:
+```
+* trebuie introdus exemplu *
+```
+

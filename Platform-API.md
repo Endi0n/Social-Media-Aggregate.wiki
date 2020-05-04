@@ -8,7 +8,11 @@ Returns profile informations (picture/name/followers) for a platform.
 
 **Return**: JSON like:
 ```
-* trebuie introdus exemplu *
+{
+    "followers": 0,
+    "id": "AntonBarbu2",
+    "name": "Anton Barbu"
+}
 ```
 
 # 2. Retrieve Posts

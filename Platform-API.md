@@ -124,6 +124,8 @@ Creates a post, with an image, gif, video, or text. On Twitter, you can post onl
 
 `POST https://sma-a4.herokuapp.com/<platform>/post`
 
+Form parameters(In body -> form-data): text, file[], file_url[]. The type of text and file_url[] is text. The type of file[] is File.
+
 **Example**: https://sma-a4.herokuapp.com/twitter/post
 
 **Return**: JSON like:

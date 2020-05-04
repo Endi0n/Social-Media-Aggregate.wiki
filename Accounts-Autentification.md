@@ -13,6 +13,12 @@ POST `http://sma-a4.herokuapp.com/auth/login`
 
 Form Parameters: email, password
 
+## Logout:
+POST `http://sma-a4.herokuapp.com/auth/logout`
+
+`Removes the cookie.`
+
+
 ## Signup:
 POST `http://sma-a4.herokuapp.com/auth/signup`
 

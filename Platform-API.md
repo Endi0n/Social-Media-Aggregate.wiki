@@ -98,4 +98,17 @@ Returns posts in a descending order according to the number of likes.
     ]
 }
 ```
+# 6. Delete Post
 
+Deletes a certain post.
+
+`DELETE http://sma-a4.herokuapp.com/<platform>/post/<post_id>`
+
+**Example**: http://sma-a4.herokuapp.com/linkedin/post/6660191712540938241
+
+**Return**: JSON like:
+```
+{
+    "message": "Post deleted."
+}
+```

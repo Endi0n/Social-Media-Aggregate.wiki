@@ -143,7 +143,7 @@ Returns the follower count history between [date_begin, date_end]. A new entry i
 
 **Parameters** (In Postman -> **Params**) :
 
-`date_begin` - [default: 1 ianuarie 1970],
+`date_begin` - [default: 1 January 1970],
 
 `date_end`   - [default: current timestamp]
 

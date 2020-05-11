@@ -77,7 +77,7 @@ Returns statistics (likes/comments/shares average and sum) for a platform.
 ```
 # 5. Post Ranking
 
-Returns posts in a descending order according to the number of likes.
+Returns posts in descending order according to the number of likes.
 
 `GET http://sma-a4.herokuapp.com/<platform>/profile/posts/ranked`
 
@@ -132,5 +132,35 @@ Form parameters(In Postman -> In body -> form-data): text, file[], file_url[]. T
 ```
 {
     "message": "Posted successfully."
+}
+```
+
+# 9. Retrieve Daily Follower Count
+
+Returns the follower count history between [date_begin, date_end]. A new entry is added automatically every day at 2:00 AM. The timestamp is a Unix Timestamp.
+
+`GET http://sma-a4.herokuapp.com/<platform>/profile/stats`
+
+Parameters (In Postman -> Params) :
+date_begin - [default: 1 ianuarie 1970],
+date_end   - [default: current timestamp]
+Both take a Unix Timestamp value.
+
+**Example**: http://sma-a4.herokuapp.com/linkedin/profile/stats
+
+**Return**: JSON like:
+```
+{
+    "followers_count": [
+        {
+            "automatic": true,
+            "followers": 1,
+            "timestamp": 1589153450.618462
+        },
+        {
+            "automatic": true,
+            "followers": 1,
+            "timestamp": 1589067062.466155
+        }
 }
 ```

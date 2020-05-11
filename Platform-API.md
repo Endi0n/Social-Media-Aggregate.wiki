@@ -142,8 +142,11 @@ Returns the follower count history between [date_begin, date_end]. A new entry i
 `GET http://sma-a4.herokuapp.com/<platform>/profile/stats`
 
 Parameters (In Postman -> Params) :
+
 date_begin - [default: 1 ianuarie 1970],
+
 date_end   - [default: current timestamp]
+
 Both take a Unix Timestamp value.
 
 **Example**: http://sma-a4.herokuapp.com/linkedin/profile/stats

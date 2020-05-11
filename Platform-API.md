@@ -124,7 +124,7 @@ Creates a post, with an image, gif, video, or text. On Twitter, you can post onl
 
 `POST https://sma-a4.herokuapp.com/<platform>/post`
 
-Form parameters(In Postman -> In body -> form-data): text, file[], file_url[]. The type of text and file_url[] is text. The type of file[] is File. https://assets.postman.com/postman-docs/form-file.jpg
+Form parameters(In Postman -> In body -> form-data): text, files[], files_url[]. The type of text and files_url[] is text. The type of files[] is File. https://assets.postman.com/postman-docs/form-file.jpg
 
 **Example**: https://sma-a4.herokuapp.com/twitter/post
 
@@ -171,7 +171,7 @@ Both take a **Unix Timestamp** value.
 
 # 10. Retrieve Daily Stats 
 
-Returns the follower average and sum history (the number of comments, likes and shares + a timestamp) between [date_begin, date_end]. A new entry is added automatically every day at 2:00 AM. The timestamp is a Unix Timestamp.
+Returns the follower average and sum history (the number of comments, likes and shares + a timestamp) between [date_begin, date_end]. A new entry is added automatically every day at 23:30 (UTC-0), and every time a user makes a new post.
 
 `GET http://sma-a4.herokuapp.com/<platform>/profile/posts/stats/`
 
@@ -186,6 +186,7 @@ Both take a **Unix Timestamp** value.
 **Example**: http://sma-a4.herokuapp.com/linkedin/profile/posts/stats/timeline?date_begin=1588980671.537361&date_end=1589153450.618462
 
 **Return**: JSON like:
+The timestamp is a Unix Timestamp.
 ```
 {
         "entries": [
@@ -216,6 +217,47 @@ Both take a **Unix Timestamp** value.
             "shares_sum": 5,
             "timestamp": 1588980671.537361
         }
+    ]
+}
+```
+
+# 10. Retrieve Posts Statistics
+
+Returns statistics (likes/comments/shares average and sum) for a platform's posts. Like #4, but timelined.
+A new entry is added automatically every day at 23.30 (UTC-0) for the current's week posts statistics.
+
+**Parameters** (In Postman -> **Params**) :
+
+`date_begin` - [default: 1 January 1970]
+
+`date_end`   - [default: current timestamp]
+
+**Example**: http://sma-a4.herokuapp.com/twitter/profile/stats/timeline
+
+**Return**: JSON like
+
+```
+{
+    "entries": [
+        {
+            "comments_avg": 0,
+            "comments_sum": 0,
+            "likes_avg": 0,
+            "likes_sum": 0,
+            "shares_avg": 0,
+            "shares_sum": 0,
+            "timestamp": 1589153450.618462
+        },
+        {
+            "comments_avg": 0,
+            "comments_sum": 0,
+            "likes_avg": 0,
+            "likes_sum": 0,
+            "shares_avg": 0,
+            "shares_sum": 0,
+            "timestamp": 1589067062.466155
+        },
+       ...
     ]
 }
 ```

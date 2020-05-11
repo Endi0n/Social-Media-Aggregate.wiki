@@ -137,7 +137,7 @@ Form parameters(In Postman -> In body -> form-data): text, files[], files_url[].
 
 # 9. Retrieve Daily Follower Count
 
-Returns the follower count history between [date_begin, date_end]. A new entry is added automatically every day at 2:00 AM. The timestamp is a Unix Timestamp.
+Returns the follower count history between [date_begin, date_end]. A new entry is added automatically every day at 23:30 (UTC-0), and every time a user makes a new post. The timestamp is a Unix Timestamp.
 
 `GET http://sma-a4.herokuapp.com/<platform>/profile/stats`
 
@@ -171,8 +171,7 @@ Both take a **Unix Timestamp** value.
 
 # 10. Retrieve Daily Stats 
 
-Returns the follower average and sum history (the number of comments, likes and shares + a timestamp) between [date_begin, date_end]. A new entry is added automatically every day at 23:30 (UTC-0), and every time a user makes a new post.
-
+Returns the follower average and sum history (the number of comments, likes and shares + a timestamp) between [date_begin, date_end]. A new entry is added automatically every day at 23:30 (UTC-0)
 `GET http://sma-a4.herokuapp.com/<platform>/profile/posts/stats/`
 
 **Parameters** (In Postman -> **Params**) :
@@ -217,47 +216,6 @@ The timestamp is a Unix Timestamp.
             "shares_sum": 5,
             "timestamp": 1588980671.537361
         }
-    ]
-}
-```
-
-# 10. Retrieve Pots Timelined Statistics
-
-Returns statistics (likes/comments/shares average and sum) for a platform's posts. Like #4, but timelined.
-A new entry is added automatically every day at 23.30 (UTC-0) for the current's week posts statistics.
-
-**Parameters** (In Postman -> **Params**) :
-
-`date_begin` - [default: 1 January 1970]
-
-`date_end`   - [default: current timestamp]
-
-**Example**: http://sma-a4.herokuapp.com/twitter/profile/stats/timeline
-
-**Return**: JSON like
-
-```
-{
-    "entries": [
-        {
-            "comments_avg": 0,
-            "comments_sum": 0,
-            "likes_avg": 0,
-            "likes_sum": 0,
-            "shares_avg": 0,
-            "shares_sum": 0,
-            "timestamp": 1589153450.618462
-        },
-        {
-            "comments_avg": 0,
-            "comments_sum": 0,
-            "likes_avg": 0,
-            "likes_sum": 0,
-            "shares_avg": 0,
-            "shares_sum": 0,
-            "timestamp": 1589067062.466155
-        },
-       ...
     ]
 }
 ```

@@ -172,6 +172,7 @@ Both take a **Unix Timestamp** value.
 # 10. Retrieve Daily Stats 
 
 Returns the follower average and sum history (the number of comments, likes and shares + a timestamp) between [date_begin, date_end]. A new entry is added automatically every day at 23:30 (UTC-0)
+
 `GET http://sma-a4.herokuapp.com/<platform>/profile/posts/stats/`
 
 **Parameters** (In Postman -> **Params**) :
@@ -180,12 +181,12 @@ Returns the follower average and sum history (the number of comments, likes and 
 
 `date_end`   - [default: current timestamp]
 
+
 Both take a **Unix Timestamp** value.
 
 **Example**: http://sma-a4.herokuapp.com/linkedin/profile/posts/stats/timeline?date_begin=1588980671.537361&date_end=1589153450.618462
 
 **Return**: JSON like:
-The timestamp is a Unix Timestamp.
 ```
 {
         "entries": [

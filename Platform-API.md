@@ -169,7 +169,7 @@ Both take a **Unix Timestamp** value.
 
 Returns statistics (likes/comments/shares average and sum) for a platform's posts. Like #4, but timelined. A new entry is added automatically every day at 23:30 (UTC-0)
 
-`GET http://sma-a4.herokuapp.com/<platform>/profile/posts/stats/`
+`GET http://sma-a4.herokuapp.com/<platform>/profile/posts/stats/timeline`
 
 **Parameters** (In Postman -> **Params**) :
 

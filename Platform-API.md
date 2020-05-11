@@ -221,7 +221,7 @@ The timestamp is a Unix Timestamp.
 }
 ```
 
-# 10. Retrieve Posts Statistics
+# 10. Retrieve Pots Timelined Statistics
 
 Returns statistics (likes/comments/shares average and sum) for a platform's posts. Like #4, but timelined.
 A new entry is added automatically every day at 23.30 (UTC-0) for the current's week posts statistics.

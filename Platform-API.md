@@ -164,6 +164,58 @@ Both take a **Unix Timestamp** value.
             "automatic": true,
             "followers": 1,
             "timestamp": 1589067062.466155
+        },
+        ...
+}
+```
+
+# 10. Retrieve Daily Stats 
+
+Returns the follower average and sum history (the number of comments, likes and shares + a timestamp) between [date_begin, date_end]. A new entry is added automatically every day at 2:00 AM. The timestamp is a Unix Timestamp.
+
+`GET http://sma-a4.herokuapp.com/<platform>/profile/posts/stats/`
+
+**Parameters** (In Postman -> **Params**) :
+
+`date_begin` - [default: 1 January 1970],
+
+`date_end`   - [default: current timestamp]
+
+Both take a **Unix Timestamp** value.
+
+**Example**: http://sma-a4.herokuapp.com/linkedin/profile/posts/stats/timeline?date_begin=1588980671.537361&date_end=1589153450.618462
+
+**Return**: JSON like:
+```
+{
+        "entries": [
+        {
+            "comments_avg": 0.0,
+            "comments_sum": 0,
+            "likes_avg": 0.0,
+            "likes_sum": 0,
+            "shares_avg": 0.0,
+            "shares_sum": 0,
+            "timestamp": 1589153450.618462
+        },
+        {
+            "comments_avg": 0.25,
+            "comments_sum": 5,
+            "likes_avg": 0.15,
+            "likes_sum": 3,
+            "shares_avg": 0.25,
+            "shares_sum": 5,
+            "timestamp": 1589067062.466155
+        },
+        {
+            "comments_avg": 0.25,
+            "comments_sum": 5,
+            "likes_avg": 0.15,
+            "likes_sum": 3,
+            "shares_avg": 0.25,
+            "shares_sum": 5,
+            "timestamp": 1588980671.537361
         }
+    ]
 }
 ```

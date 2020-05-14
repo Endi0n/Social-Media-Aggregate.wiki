@@ -305,7 +305,7 @@ Both take a **Unix Timestamp** value.
 }
 ```
 
-# 12. Retrieve the default Tumblr Blog / Linkedin Company
+# 13. Retrieve the default Tumblr Blog / Linkedin Company
 
 The GET method returns the current default page. If a page has not been set, it returns null.
 
